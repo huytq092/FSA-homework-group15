@@ -1,0 +1,42 @@
+C:\Users\Cun\Source\Repos\FlowerStore\bin\Debug\net8.0\FlowerStore.exe
+C:\Users\Cun\Source\Repos\FlowerStore\bin\Debug\net8.0\FlowerStore.deps.json
+C:\Users\Cun\Source\Repos\FlowerStore\bin\Debug\net8.0\FlowerStore.runtimeconfig.json
+C:\Users\Cun\Source\Repos\FlowerStore\bin\Debug\net8.0\FlowerStore.dll
+C:\Users\Cun\Source\Repos\FlowerStore\bin\Debug\net8.0\FlowerStore.pdb
+C:\Users\Cun\Source\Repos\FlowerStore\obj\Debug\net8.0\FlowerStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cun\Source\Repos\FlowerStore\obj\Debug\net8.0\FlowerStore.AssemblyInfoInputs.cache
+C:\Users\Cun\Source\Repos\FlowerStore\obj\Debug\net8.0\FlowerStore.AssemblyInfo.cs
+C:\Users\Cun\Source\Repos\FlowerStore\obj\Debug\net8.0\FlowerStore.csproj.CoreCompileInputs.cache
+C:\Users\Cun\Source\Repos\FlowerStore\obj\Debug\net8.0\FlowerStore.dll
+C:\Users\Cun\Source\Repos\FlowerStore\obj\Debug\net8.0\refint\FlowerStore.dll
+C:\Users\Cun\Source\Repos\FlowerStore\obj\Debug\net8.0\FlowerStore.pdb
+C:\Users\Cun\Source\Repos\FlowerStore\obj\Debug\net8.0\FlowerStore.genruntimeconfig.cache
+C:\Users\Cun\Source\Repos\FlowerStore\obj\Debug\net8.0\ref\FlowerStore.dll
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\bin\Debug\net8.0\FlowerStore.exe
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\bin\Debug\net8.0\FlowerStore.deps.json
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\bin\Debug\net8.0\FlowerStore.runtimeconfig.json
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\bin\Debug\net8.0\FlowerStore.dll
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\bin\Debug\net8.0\FlowerStore.pdb
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\obj\Debug\net8.0\FlowerStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\obj\Debug\net8.0\FlowerStore.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\obj\Debug\net8.0\FlowerStore.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\obj\Debug\net8.0\FlowerStore.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\obj\Debug\net8.0\FlowerStore.dll
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\obj\Debug\net8.0\refint\FlowerStore.dll
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\obj\Debug\net8.0\FlowerStore.pdb
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\obj\Debug\net8.0\FlowerStore.genruntimeconfig.cache
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN-master\obj\Debug\net8.0\ref\FlowerStore.dll
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\bin\Debug\net8.0\FlowerStore.exe
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\bin\Debug\net8.0\FlowerStore.deps.json
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\bin\Debug\net8.0\FlowerStore.runtimeconfig.json
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\bin\Debug\net8.0\FlowerStore.dll
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\bin\Debug\net8.0\FlowerStore.pdb
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\obj\Debug\net8.0\FlowerStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\obj\Debug\net8.0\FlowerStore.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\obj\Debug\net8.0\FlowerStore.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\obj\Debug\net8.0\FlowerStore.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\obj\Debug\net8.0\FlowerStore.dll
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\obj\Debug\net8.0\refint\FlowerStore.dll
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\obj\Debug\net8.0\FlowerStore.pdb
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\obj\Debug\net8.0\FlowerStore.genruntimeconfig.cache
+C:\Users\admin\OneDrive\Máy tính\P R N\ProjectPRN\obj\Debug\net8.0\ref\FlowerStore.dll
