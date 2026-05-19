@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\P R N\\ProjectPRN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D9AA64B-C2AC-42FE-AE3A-954130ECD787}|FlowerStore.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\p r n\\projectprn\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D9AA64B-C2AC-42FE-AE3A-954130ECD787}|FlowerStore.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D9AA64B-C2AC-42FE-AE3A-954130ECD787}|FlowerStore.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\p r n\\projectprn\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D9AA64B-C2AC-42FE-AE3A-954130ECD787}|FlowerStore.csproj|solutionrelative:orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D9AA64B-C2AC-42FE-AE3A-954130ECD787}|FlowerStore.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\p r n\\projectprn\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D9AA64B-C2AC-42FE-AE3A-954130ECD787}|FlowerStore.csproj|solutionrelative:order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D9AA64B-C2AC-42FE-AE3A-954130ECD787}|FlowerStore.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\p r n\\projectprn\\flowerstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D9AA64B-C2AC-42FE-AE3A-954130ECD787}|FlowerStore.csproj|solutionrelative:flowerstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D9AA64B-C2AC-42FE-AE3A-954130ECD787}|FlowerStore.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\p r n\\projectprn\\flower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D9AA64B-C2AC-42FE-AE3A-954130ECD787}|FlowerStore.csproj|solutionrelative:flower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D9AA64B-C2AC-42FE-AE3A-954130ECD787}|FlowerStore.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\p r n\\projectprn\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D9AA64B-C2AC-42FE-AE3A-954130ECD787}|FlowerStore.csproj|solutionrelative:customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\P R N\\ProjectPRN\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\P R N\\ProjectPRN\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T08:48:28.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\P R N\\ProjectPRN\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "OrderDetail.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\P R N\\ProjectPRN\\OrderDetail.cs",
+              "RelativeToolTip": "OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T08:48:19.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\P R N\\ProjectPRN\\Order.cs",
+              "RelativeDocumentMoniker": "Order.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\P R N\\ProjectPRN\\Order.cs",
+              "RelativeToolTip": "Order.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T08:48:07.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FlowerStore.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\P R N\\ProjectPRN\\FlowerStore.cs",
+              "RelativeDocumentMoniker": "FlowerStore.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\P R N\\ProjectPRN\\FlowerStore.cs",
+              "RelativeToolTip": "FlowerStore.cs",
+              "ViewState": "AgIAAOwAAAAAAAAAAAAQwBQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T08:47:52.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Flower.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\P R N\\ProjectPRN\\Flower.cs",
+              "RelativeDocumentMoniker": "Flower.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\P R N\\ProjectPRN\\Flower.cs",
+              "RelativeToolTip": "Flower.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T08:47:10.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\P R N\\ProjectPRN\\Customer.cs",
+              "RelativeDocumentMoniker": "Customer.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\P R N\\ProjectPRN\\Customer.cs",
+              "RelativeToolTip": "Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T08:47:01.994Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
